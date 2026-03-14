@@ -1,0 +1,1659 @@
+{
+    "inventoryItems": [
+        {
+            "objectId": "HB_Torso01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "DF_Legs01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "KS_Torso02_03",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "CM_Torso04_01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "WR_Body01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "JP_Torso01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "JP_Torso04_02",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "S34_Torso007",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "HU_042",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "NR_BoneSaw01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "JP_Head01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "MS_Torso02_02",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "S37_Torso008",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "S29_Torso02_02",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "S35_Torso01_05",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "TR_Machete01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "WR_Head01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "MT_Legs01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "AP_BDG_02",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "HB_Legs01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "MT_Head01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "TR_Body01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "S25_Torso008",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "S31_Torso01_05",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "SwedenKiller_W01_CV01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "S49_Torso01_05",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "NK_Head01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "CM_Torso01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "DF_Head01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "SwedenKiller_W01_CV02",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "HK_Body010",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "S41_Torso007",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "DK_Torso001_04",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "NR_Head01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "US_Torso011_01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "SwedenKiller_W01_CV03",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "HS_Torso013",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "CM_Legs01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "WR_Machete02_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "JP_Legs01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "CM_Head01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "NK_Torso01_05",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "MT_Torso01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "TR_Head01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "S23_Torso013",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "HK_Head01_01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "SwedenKiller_W01_CV04",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "AV_Torso002_03",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "S36_Torso01_05",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "S46_Torso008",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "HB_Hammer01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "NK_Legs01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "S45_Torso007",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "S28_Torso008",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "DF_Torso01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "SwedenSurvivor_Torso02_03",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "NR_Body01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "AP_011",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "DF_Torso04_TwitchKraken",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "S24_Torso01_05",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "NK_Torso01_LP01",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "FM_Torso01_05",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "GS_Torso01_05",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "MT_Torso04_TwitchKraken",
+            "origin": "entitlement",
+            "quantity": 1
+        },
+        {
+            "objectId": "K41P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K41P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K41P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Ace_In_The_Hole",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Open_Handed",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Up_The_Ante",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Diversion",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Deliverance",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Autodidact",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "FlipFlop",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "BuckleUp",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "TheMettleOfMan",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "BeastOfPrey",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Hex_HuntressLullaby",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "TerritorialImperative",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "BorrowedTime",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "SelfSufficient",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "LeftBehind",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "BloodHound",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Predator",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Shadowborn",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "BBQAndChilli",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "InTheDark",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "FranklinsLoss",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Agitation",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Brutal_Strength",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Unnerving_Presence",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Botany_Knowledge",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Empathy",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Self_Care",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Coulrophobia",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "pop_goes_the_weasel",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Bamboozle",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Surge",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Mindbreaker",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "CruelConfinement",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Bond",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Leader",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Prove_Thyself",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Tenacity",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "DetectivesHunch",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "StakeOut",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Technician",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Lithe",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Alert",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "ImAllEars",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "ThrillingTremors",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "FurtiveChase",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Gearhead",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "DeadMansSwitch",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "HexRetribution",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Enduring",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Lightborn",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Tinkerer",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Calm_Spirit",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Iron_Will",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Saboteur",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Solidarity",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Poised",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "HeadOn",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Breakdown",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Aftercare",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Distortion",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "ForcedPenance",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "TrailofTorment",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Deathbound",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "DragonsGrip",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "HexUndying",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "HexBloodFavor",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K22P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K22P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K22P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K23P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K23P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K23P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K24P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K24P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K24P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K26P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K26P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K26P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K27P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K27P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K27P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K28P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K28P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K28P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K29P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K29P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K29P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K30P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K30P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K30P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K31P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K31P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K31P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K32P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K32P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K32P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K33P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K33P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K33P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K34P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K34P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K34P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K35P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K35P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K35P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K36P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K36P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K36P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K37P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K37P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K37P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K38P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K38P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K38P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K39P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K39P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K39P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K40P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K40P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K40P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K42P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K42P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "K42P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "WindowsOfOpportunity",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "BoilOver",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Dance_with_me",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "OverwhelmingPresence",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "MonitorAndAbuse",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "GeneratorOvercharge",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "SoleSurvivor",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "DecisiveStrike",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "ObjectOfObsession",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Discordance",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "MadGrit",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Ironmaiden",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Adrenaline",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "QuickQuiet",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Sprint_Burst",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "BetterTogether",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Fixated",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "InnerStrength",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Balanced_Landing",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Urban_Evasion",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Streetwise",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "BloodWarden",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "FireUp",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "RememberMe",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Thanatophobia",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "NurseCalling",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Stridor",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "ZanshinTactics",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "BloodEcho",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Nemesis",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "HangmansTrick",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Surveillance",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "MakeYourChoice",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "CorruptIntervention",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "InfectiousFright",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "DarkDevotion",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Pharmacy",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Vigil",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "WakeUp",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "SoulGuard",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "BloodPact",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "RepressedAlliance",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Visionary",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "DesperateMeasures",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "BuiltToLast",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S24P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S24P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S24P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S25P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S25P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S25P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S26P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S26P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S26P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S27P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S27P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S27P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S28P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S28P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S28P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S29P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S29P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S29P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S30P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S30P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S30P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S31P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S31P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S31P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S32P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S32P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S32P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S33P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S33P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S33P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S34P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S34P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S34P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S35P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S35P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S35P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S36P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S36P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S36P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S37P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S37P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S37P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S38P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S38P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S38P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S39P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S39P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S39P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S40P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S40P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S40P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S41P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S41P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S41P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S42P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S42P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S42P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S43P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S43P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S43P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S44P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S44P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S44P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S45P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S45P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S45P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S46P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S46P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S46P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S47P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S47P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S47P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S48P01",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S48P02",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "S48P03",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Save_The_Best_For_Last",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Dying_Light",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Play_With_Your_Food",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "DeadHard",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "NoMither",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "WereGonnaLiveForever",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "SpiritFury",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Hex_HauntedGround",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Rancor",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Babysitter",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Camaraderie",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "SecondWind",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Hex_Devour_Hope",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Hex_Ruin",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Hex_The_Third_Seal",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "LuckyBreak",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "AnyMeansNecessary",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "Breakout",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "OffTheRecord",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "RedHerring",
+            "origin": "entitlement",
+            "quantity": 3
+        },
+        {
+            "objectId": "ForThePeople",
+            "origin": "entitlement",
+            "quantity": 3
+        }
+    ]
+}
